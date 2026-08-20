@@ -13,6 +13,19 @@ wie das funktioniert.
 
 ---
 
+## Die Dokumentation
+
+| Kapitel | Inhalt |
+|---|---|
+| [Architektur](doku/architektur.md) | was worauf läuft: Komponenten, Datenfluss, der Faktor-50-Trick, warum kein Framework |
+| [Die Figuren](doku/figuren.md) | das Dossier-Format, die egozentrische Projektion, das Wissensmodell — und warum Nebenfiguren klein bleiben müssen |
+| [Weltuhr und Schiedsrichter](doku/weltuhr-und-schiedsrichter.md) | die Zwei-Ebenen-Uhr, die Szenenregeln, die Drama-Engine |
+| [Der Kanon-Wächter](doku/kanon-waechter.md) | die Regelklassen, das zweistufige Verwerfen, echte Fänge — und die zwei Fehlarten eines Wächters |
+| [Erzähler und Folgen](doku/erzaehler-und-folgen.md) | das tägliche Serienformat, die Stimm-Disziplin, die Qualitätsschleife |
+| [Messwerte und Lehren](doku/messwerte-und-lehren.md) | die Zahlen — und fünf Lehren, die teuer genug waren, um sie aufzuschreiben |
+| [Beobachtungen](doku/beobachtungen.md) | wie sich die Agenten **wirklich** verhalten: was wir uns anschauen und was sich zeigt |
+| [Bilder und Videos](doku/bilder-und-videos.md) | die Bildsprache der Cover, warum kein Gesicht lesbar ist, die Bewegungsregel „fast keine" |
+
 ## Die Architektur in fünf Sätzen
 
 1. **Jede Figur ist ein eigener, werkzeugloser LLM-Aufruf** (`claude -p`,
