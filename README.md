@@ -20,6 +20,7 @@ wie das funktioniert.
 | [Architektur](doku/architektur.md) | was worauf läuft: Komponenten, Datenfluss, der Faktor-50-Trick, warum kein Framework |
 | [Die Figuren](doku/figuren.md) | das Dossier-Format, die egozentrische Projektion, das Wissensmodell — und warum Nebenfiguren klein bleiben müssen |
 | [Weltuhr und Schiedsrichter](doku/weltuhr-und-schiedsrichter.md) | die Zwei-Ebenen-Uhr, die Szenenregeln, die Drama-Engine |
+| [Parallelwelten](doku/parallelwelten.md) | jeder Lauf ist eine eigene Wirklichkeit: warum ein Archiv nie zwei Welten mischt, verworfene Welten nicht geflickt werden — und was Vergleichsläufe hergeben |
 | [Der Kanon-Wächter](doku/kanon-waechter.md) | die Regelklassen, das zweistufige Verwerfen, echte Fänge — und die zwei Fehlarten eines Wächters |
 | [Erzähler und Folgen](doku/erzaehler-und-folgen.md) | das tägliche Serienformat, die Stimm-Disziplin, die Qualitätsschleife |
 | [Messwerte und Lehren](doku/messwerte-und-lehren.md) | die Zahlen — und fünf Lehren, die teuer genug waren, um sie aufzuschreiben |

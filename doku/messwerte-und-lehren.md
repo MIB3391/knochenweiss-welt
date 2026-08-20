@@ -58,3 +58,17 @@ produziert keine Fehler — es versteckt sie.
 Nie: Zahl → ändern. Ein Messwert sagt nur *schau hier hin*. Zweimal hätte
 eine automatische „Reparatur" intakte Kapitel beschädigt, weil das Messwerkzeug
 das falsche Feld maß. Beide Male hat das Lesen vor dem Ändern es verhindert.
+
+## Weitere Lehren stehen bei ihren Kapiteln
+
+- **Ein Wächter, der nur warnt, ist Dekoration** — und ein zu scharfer
+  kostet stillschweigend Material → [kanon-waechter.md](kanon-waechter.md)
+- **Eine Nebenfigur, die dauernd Bedeutsames tut, ist ein Dossier-Fehler**
+  → [figuren.md](figuren.md)
+- **Eine verworfene Welt wird nicht geflickt** — jede spätere Entscheidung
+  fußt auf den falschen Takten → [parallelwelten.md](parallelwelten.md)
+- **Der Stil steht im Prompt, nicht im Referenzbild**, und die
+  Bewegungsregel heißt „fast keine" → [bilder-und-videos.md](bilder-und-videos.md)
+- **Erfundene Vorgeschichte ist der hartnäckigste Modellfehler** — gegen
+  ihn hilft keine Anweisung, nur die Verwerfen-Schleife
+  → [beobachtungen.md](beobachtungen.md)
